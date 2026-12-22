@@ -1,0 +1,104 @@
+
+.logoOf{
+    position: relative;
+    margin: 70px;
+    width: 250px;
+    height: 200px;
+}
+
+.texteOf{
+    position: relative;
+    top: -55px;
+    right:  50px;
+    width: 631px;
+    height: 200px;
+}
+
+.enBeaucoup{
+    position: relative;
+    bottom: 100px;
+    left: 600px;
+    font-family: "Brush Script MT", cursive;
+    font-size: 28px;
+    font-style: italic;
+    font-weight: normal;
+    color: #27B7F5;
+    letter-spacing: 1px;
+}
+
+
+.bloc1{
+padding: 250px, 30px;
+}
+
+.accueil{
+    position: relative;
+    bottom: 220px;
+    left: 250px;
+    font-family: Arial, sans-serif;
+    font-size: 120px;
+    font-weight: 900;
+    color: #09275C;
+    letter-spacing: 1px;
+    text-decoration: underline;
+    text-decoration-thickness: 15px;
+    text-underline-offset: 4px;
+}
+
+.nbModel{
+    position: relative;
+    bottom: 340px;
+    left: 400px;
+    font-size: 30px;
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+}
+
+.bloc2{
+    padding: 20px;
+}
+
+.imageAmbre{
+    position: relative;
+    top: -300px;
+    width: 500px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 15px -15px 20px rgba(0, 0, 0, 0.45);
+}
+
+.imageCarla{
+    position: relative;
+    top: -958px;
+    right: -540px;
+    width: 486px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 15px -15px 20px rgba(0, 0, 0, 0.45);
+}
+
+a img {
+    transition: transform 0.15s ease;
+}
+
+a img:active {
+    transform: scale(0.90);
+}
+
+.textAmbre{
+    position: relative;
+    top: -270px;
+    right: 420px;
+    font-size: 30px;
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+}
+
+.textCarla{
+    position: relative;
+    top: -930px;
+    right: -150px;
+    font-size: 30px;
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+}
